@@ -57,8 +57,8 @@
                     </div> --}}
 
                     <p class="mt-auto mb-0">
-                        <script>document.write(new Date().getFullYear())</script> © Garage Admin - By <span
-                            class="fw-bold text-decoration-underline text-uppercase text-reset fs-12">Ah-Jin</span>
+                        <script>document.write(new Date().getFullYear())</script> © Jin Garage Admin - By <span
+                            class="fw-bold text-decoration-underline text-uppercase text-reset fs-12">Sung JinWoo</span>
                     </p>
                 </div>
             </div>

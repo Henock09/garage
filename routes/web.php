@@ -8,9 +8,8 @@ use App\Http\Controllers\ReparationController;
 use App\Http\Controllers\TechnicienController;
 use App\Http\Controllers\VehicleController;
 
-// public landing page for guests
 Route::get('/', function () {
-    return view('admin.landing_page');
+    return to_route('admin.landing_page');
 })->name('home');
 
 Route::get('/admin/login', function () {
@@ -34,7 +33,7 @@ Route::post('/admin/register',
 ->name('registration');
 
 
-
+/* 
 Route::get('/Techniciens', [TechnicienController::class, 'index'])->name('techniciens.index');
 
 Route::get('/Techniciens/create', [TechnicienController::class, 'create'])->name('techniciens.create');
@@ -80,7 +79,7 @@ Route::get('/Reparations/edit', [ReparationController::class, 'edit'])->name('re
 Route::put('/Reparations/{id}', [ReparationController::class, 'update'])->name('reparations.update');
 
 Route::delete('/Reparations/{id}', [ReparationController::class, 'destroy'])->name('reparations.destroy');
-
+ */
 
 
 Route::middleware(['auth',])->group(function () {

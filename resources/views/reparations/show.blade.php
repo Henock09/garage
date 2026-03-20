@@ -5,7 +5,7 @@
     <h1>Repair Booking Details 🔍</h1>
 
     <p><strong>ID:</strong> {{ $reparation->id }}</p>
-    <p><strong>Immatricule:</strong> {{ $reparation->vehicle->immatricule }}</p>
+    <p><strong>Immatriculation:</strong> {{ $reparation->vehicle->immatriculation }}</p>
     <p><strong>Technicien:</strong> {{ $reparation->technicien->nom }} {{ $reparation->technicien->prenom }}</p>
     <p><strong>Date:</strong> {{ optional($reparation->date)->format('Y-m-d') }}</p>
     <p><strong>Durée:</strong> {{ optional($reparation->duree_main_oeuvre)->format('H:I:S') }}</p>
