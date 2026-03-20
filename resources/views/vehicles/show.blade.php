@@ -70,7 +70,7 @@
                                             <td>{{ $reparation->date->format('d/m/Y') }}</td>
                                             <td>{{ $reparation->technicien->nom ?? 'N/C' }}</td>
                                             <td>{{ Str::limit($reparation->objet_reparation, 50) }}</td>
-                                            <td><strong>{{ number_format($reparation->cout, 2) }} €</strong></td>
+                                            <td><strong>{{ $reparation->cout }} €</strong></td>
                                         </tr>
                                     @endforeach
                                 </tbody>

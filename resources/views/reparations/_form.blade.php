@@ -67,8 +67,8 @@
     <label for="cout" class="form-label">Coût (€) <span class="text-danger">*</span></label>
     <input type="number" name="cout" id="cout" step="1" min="0"
            class="form-control @error('cout') is-invalid @enderror"
-           value="{{ old('cout', isset($reparation->cout) ? number_format($reparation->cout, 2, '.', '') : '') }}" required>
-    @error('cout')
+           value="{{ old('cout', isset($reparation->cout) ? $reparation->cout : '') }}" required>
+    @error("cout")
         <div class="invalid-feedback">{{ $message }}</div>
     @enderror
 </div>

@@ -48,7 +48,7 @@
                                             <td>{{ $reparation->vehicle->immatriculation }}</td>
                                             <td>{{ $reparation->date->format('d/m/Y') }}</td>
                                             <td>{{ Str::limit($reparation->objet_reparation, 40) }}</td>
-                                            <td><strong>{{ number_format($reparation->cout, 2) }} €</strong></td>
+                                            <td><strong>{{ $reparation->cout }}</strong></td>
                                         </tr>
                                     @endforeach
                                 </tbody>
